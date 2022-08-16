@@ -6,7 +6,7 @@ This is an example of fitting pseudo data for the paper
 ## Load synthetic data
 
 rm(list = ls())
-load("Data/UKHLS_synthetic.rda")
+load(url("https://github.com/slzhang-fd/jsem-ukhls/blob/main/inst/UKHLS_synthetic.rda?raw=true"))
 
 ##############################################
 ## Load jsem package
