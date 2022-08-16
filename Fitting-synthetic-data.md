@@ -1,5 +1,5 @@
 This is an example of fitting pseudo data for the paper
-> Latent variable models for dyadic data with zero inflation: Analysis of intergenerational exchanges of family support.
+> Kuha, J., Zhang, S., & Steele, F. (2021). [Latent variable models for multivariate dyadic data with zero inflation: Analysis of intergenerational exchanges of family support.](https://arxiv.org/abs/2104.11531)
 
 ```
 ##############################################
