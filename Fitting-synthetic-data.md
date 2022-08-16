@@ -1,4 +1,32 @@
-Welcome to the jsem-ukhls wiki!
-
 This is an example of fitting pseudo data for the paper
 > Latent variable models for dyadic data with zero inflation: Analysis of intergenerational exchanges of family support.
+
+```
+##############################################
+## Load synthetic data
+
+rm(list = ls())
+load("Data/UKHLS_synthetic.rda")
+
+##############################################
+## Load jsem package
+
+library(jsem)
+
+##############################################
+## Fit full model
+
+mod_f <- formula(~ female + partnerinhh + emp_unemployed + emp_inactive +
+  cany + cy_2to4 + cy_5to10 + cy_11to16 + cy_gt16 + age40 +
+  parmaxage70 + palone + distlong + nsibs + logincome)
+
+##############################################
+## It takes about 3 hrs for the following MCMC length settings
+## A shorter length may be chosen to save some time
+
+pseudo_data_res <-
+  dylanie_model_simple(mod_f, data = pseudo_data, mcmc_len = 1000)
+
+pseudo_data_res <- 
+  dylanie_model_update(pseudo_data_res, mcmc_len = 9000)
+```
