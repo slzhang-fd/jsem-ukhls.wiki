@@ -18,7 +18,7 @@ library(jsem)
 
 mod_f <- formula(~ female + partnerinhh + emp_unemployed + emp_inactive +
   cany + cy_2to4 + cy_5to10 + cy_11to16 + cy_gt16 + age40 +
-  parmaxage70 + palone + distlong + nsibs12 + logincome)
+  parmaxage70 + palone + distlong + nsibs12 + nsibs3plus + logincome)
 
 ##############################################
 ## It takes about 3 hrs for the following MCMC length settings
